@@ -8,7 +8,7 @@ to /output.
 import os
 from pathlib import Path
 
-ENTRY = "You flipped me six times looking for the cold side — congratulations, now we're both warm and emotionally unavailable."
+ENTRY = "Six flips hunting my cold side and you found it — congratulations, now we're both wide awake and warm."
 
 
 def main() -> None:
